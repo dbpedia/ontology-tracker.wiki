@@ -1,5 +1,3 @@
-# How the ontology is edited and validated
-
 **TODO** this docu needs to be very nice
 
 ## How to edit
