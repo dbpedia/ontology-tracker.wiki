@@ -1,7 +1,7 @@
 # Guidelines
 
 ***
-**Note: the guidelines are currently under discussion, please use the issue tracker to make comments. **
+**Note:** the guidelines are currently under discussion, please use the issue tracker to make comments.
 
 ***
 
