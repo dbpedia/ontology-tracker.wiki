@@ -22,8 +22,18 @@ Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, 
 * Which classes must not be subclassed:
 Person -> add Professions where? under condition?
 
-* Monohierarchical Tree vs. Polyhierarchy (Must classes have only one superclass?)
+* Monohierarchical tree vs. Polyhierarchy (Must classes have only one superclass?)
 Yes
+
+## Property structure
+* Monohierarchical tree vs. Polyhierarchy (Must properties have only one superproperty?)
+Yes
+
+* If rdfs:domain and range exist, properties must not have complex values, i.e. only one class from dbo:namespace?
+Yes 
+
+* Properties should/must have at least one rdfs:domain and rdfs:range (no missing values)?
+Should
 
 ## Label and comment policy and multilinguality
 * Should/must each class and property have at least one English label and comment?
