@@ -9,7 +9,7 @@ The DBpedia Ontology is maintained by the DBpedia Community and serves the purpo
 ** Errors that strictly check your edit for conformance. So don't worry about making mistakes, they will be clearly shown and you are unable to break the ontology for other users. 
 
 We would like you to read the following pages:
-* The [guidelines](guidelines)  
+* The [Guidelines](guidelines)  
 * How the ontology is edited / validated
 * How the ontology is aligned to other ontologies
 
