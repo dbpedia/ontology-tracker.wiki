@@ -32,14 +32,20 @@ Must
 * Should several rdfs:label for the same language be allowed or should skos:prefLabel/altLabel be used for alternatives ?
 SKOS
 
-* Which property is used to give a human readable definition? 
+* Which property is used to give a human readable definition (definitory property)? 
+rdfs:comment
 
-* Should comments in several language be in sync with the English comment? (Assuming English is the normative and others are translated).
+* Should definitory properties in several language be in sync with the English one? (Assuming English is the normative and others are translations).
 Yes
 
-* Which property is used for extensive documentation on classes/properties?
+* Which property is used for extended documentation on classes/properties?
+dcterms:description
 
+* What is the structure of the values of the definitory property?
+TODO free text explanation
 
+* What is the structure of the values of the extended documentation?
+TODO markdown with the following content
   
 
 
