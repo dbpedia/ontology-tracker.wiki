@@ -11,7 +11,6 @@ The DBpedia Ontology is maintained by the DBpedia Community and serves the purpo
 
 We would like you to read the following pages:
 * The [guidelines](guidelines)  
-* [How-the-ontology-is-edited-and-validated](How the ontology is edited and validated)
 * [How the ontology is edited and validated](How-the-ontology-is-edited-and-validated)
 * How the ontology is aligned to other ontologies
 
