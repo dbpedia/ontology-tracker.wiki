@@ -1,4 +1,4 @@
-# How the ontology is edited / validated
+# How the ontology is edited and validated
 
 **TODO** this docu needs to be very nice
 
