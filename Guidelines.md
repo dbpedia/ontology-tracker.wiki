@@ -1,9 +1,12 @@
 ***
 **Note:** the guidelines are currently under discussion, please use the issue tracker to make comments.
-
 ***
 
-The guidelines are developed as a question catalogue in order to keep it compatible with other ontologies. The questions will state several options and we are indicating which decision was taken for the DBpedia Ontology and why.  
+The guidelines are developed as a question catalogue in order to keep it compatible with other ontologies. The questions will state several options and we are indicating which decision was taken for the DBpedia Ontology and why.
+
+# Language
+* `Must` produces errors, `Should` warnings  
+
 
 # Guideline catalogue
 ## External vocabularies
@@ -16,7 +19,29 @@ FOAF -> depiction, isPrimaryTopicOf, homepage
 * Which are the only top level classes allowed?
 Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, Place, TimePeriod
 
-* Which classes should not be subclassed:
+* Which classes must not be subclassed:
 Person -> add Professions where? under condition?
 
-## Label policy
+* Monohierarchical Tree vs. Polyhierarchy (Must classes have only one superclass?)
+Yes
+
+## Label and comment policy and multilinguality
+* Should/must each class and property have at least one English label and comment?
+Must
+
+* Should several rdfs:label for the same language be allowed or should skos:prefLabel/altLabel be used for alternatives ?
+SKOS
+
+* Which property is used to give a human readable definition? 
+
+* Should comments in several language be in sync with the English comment? (Assuming English is the normative and others are translated).
+Yes
+
+* Which property is used for extensive documentation on classes/properties?
+
+
+  
+
+
+
+
