@@ -7,3 +7,6 @@
 * web service or CLI can be used to validate before sending pull request
 
 ## How it is validated
+* SHACL at the moment: https://github.com/dbpedia/ontology-tracker/blob/master/guidelines/dbo.tests.shapes.ttl
+* Reasoning consistency check tbi
+* Comment/description to NIF with tests on the text tbi
