@@ -14,28 +14,34 @@ The guidelines are developed as a question catalogue in order to keep it compati
 ## External vocabularies
 * Q: Which external vocabularies are allowed in DBpedia?
     * A: list of ontologies
+
 `RDFS, OWL, SKOS, DC, PROV, GEORSS, WGS84, FOAF`
 
 * Q: Are all properties allowed from these Vocabs or only specific ones?
     * A: Specific property list for each ontology
+
 `FOAF -> depiction, isPrimaryTopicOf, homepage`
 
 ## Class structure
 * Q: Which are the only top level classes allowed?
     * A: list of classes
+
 `Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, Place, TimePeriod`
 
 * Which classes must not be subclassed:
     * A: list of classes
+
 `Person -> add Professions where? under condition?`
 
 * Monohierarchical tree vs. Polyhierarchy (Must classes have only one superclass?)
     * Yes for tree, no for acyclic graph
+
 `Yes`
 
 ## Property structure
 * Monohierarchical tree vs. Polyhierarchy (Must properties have only one superproperty?)
     * yes for tree, no for acyclic graph
+
 `Yes`
 
 * If rdfs:domain and range exist, properties must not have complex values, i.e. only one class from dbo:namespace?
@@ -45,15 +51,18 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 * Properties should/must have at least one rdfs:domain and rdfs:range (no missing values)?
     * should or must
+
 `Should`
 
 ## Label and comment policy and multilinguality
 * Should/must each class and property have at least one English label and comment?
     * should or must
+
 `Must`
 
 * Should several rdfs:label for the same language be allowed or should skos:prefLabel/altLabel be used for alternatives ?
     * several or SKOS
+
 `SKOS`
 
 * Which property is used to give a human readable definition (definitory property)? 
