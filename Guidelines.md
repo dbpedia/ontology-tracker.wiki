@@ -23,6 +23,11 @@ The guidelines are developed as a question catalogue in order to keep it compati
 `FOAF -> depiction, isPrimaryTopicOf, homepage`
 
 ## Class structure
+* Q: Should all classes have instances?
+    * Yes or No
+
+`should it for intent DBpedia design?`
+
 * Q: Is there a maximum number of top-level classes?
     * A: Yes. List of classes
 
