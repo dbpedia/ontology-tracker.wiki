@@ -34,7 +34,7 @@ The guidelines are developed as a question catalogue in order to keep it compati
 `Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, Place, TimePeriod`
 
 * Q: Is there a maximum number of subclasses per class?
-    * Yes or No
+    * No or a maximum number
 
 `No`
 
