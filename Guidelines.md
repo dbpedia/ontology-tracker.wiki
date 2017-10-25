@@ -23,15 +23,20 @@ The guidelines are developed as a question catalogue in order to keep it compati
 `FOAF -> depiction, isPrimaryTopicOf, homepage`
 
 ## Class structure
-* Q: Which are the only top level classes allowed?
-    * A: list of classes
+* Q: Is there a maximum number of top-level classes?
+    * A: Yes. List of classes
 
 `Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, Place, TimePeriod`
+
+* Q: Is there a maximum number of subclasses per class?
+    * Yes or No
+
+`No`
 
 * Which classes must not be subclassed:
     * A: list of classes
 
-`Person -> add Professions where? under condition?`
+`Person -> add Professions where? under which condition?`
 
 * Monohierarchical tree vs. Polyhierarchy (Must classes have only one superclass?)
     * Yes for tree, no for acyclic graph
