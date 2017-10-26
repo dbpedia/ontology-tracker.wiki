@@ -35,8 +35,8 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, Place, TimePeriod`
 
-* Which classes must not be subclassed:
-    * A: list of classes
+* Are there classes that cannot have subclasses?
+    * A: No or a list of classes
 
 `Person -> add Professions where? under which condition?`
 
