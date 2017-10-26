@@ -48,6 +48,11 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `Yes`
 
+* Q: Should the ontology enforce a naming convention, i.e., camel toe case with upper-case for classes and lower-case for properties names?
+     * Yes or no
+
+`Yes` 
+
 ## Property structure
 * Monohierarchical tree vs. Polyhierarchy (Must properties have only one superproperty?)
     * yes for tree, no for acyclic graph
