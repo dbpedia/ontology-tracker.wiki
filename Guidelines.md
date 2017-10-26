@@ -29,7 +29,7 @@ The guidelines are developed as a question catalogue in order to keep it compati
 `should it for intent DBpedia design?`
 
 * Q: Is there a maximum number of top-level classes?
-    * A: Yes. List of classes
+    * A: No or a list of classes
 
 `Activity, Agent, Concept, CommunicationSystem, Condition, Event, PhysicalThing, Place, TimePeriod`
 
