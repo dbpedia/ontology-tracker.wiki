@@ -22,6 +22,8 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `FOAF -> depiction, isPrimaryTopicOf, homepage`
 
+---
+
 ## Class structure
 * Q: Should all classes have instances?
     * Yes or No
@@ -53,6 +55,8 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `Yes` 
 
+---
+
 ## Property structure
 * Monohierarchical tree vs. Polyhierarchy (Must properties have only one superproperty?)
     * yes for tree, no for acyclic graph
@@ -68,6 +72,8 @@ The guidelines are developed as a question catalogue in order to keep it compati
     * should or must
 
 `Should`
+
+---
 
 ## Label and comment policy and multilinguality
 * Should/must each class and property have at least one English label and comment?
