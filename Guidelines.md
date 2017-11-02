@@ -54,6 +54,8 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `Yes`
 
+* Q: Must the sibling classes be pair-wise disjoint?
+     * Yes or no
 ---
 
 ## Property structure
