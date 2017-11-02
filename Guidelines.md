@@ -62,7 +62,10 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `No`  
 
+* Q: Can a class has more than a dozen subclasses?
+(additional intermediate categories may be necessary)
 
+`No`  
 ---
 
 ## Property structure
