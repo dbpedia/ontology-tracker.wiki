@@ -50,6 +50,10 @@ The guidelines are developed as a question catalogue in order to keep it compati
 
 `Yes` 
 
+* Q: Should it avoid class cycles in the ontology?
+
+`Yes`
+
 ---
 
 ## Property structure
