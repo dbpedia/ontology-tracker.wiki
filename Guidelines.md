@@ -105,7 +105,9 @@ TODO free text explanation
 TODO markdown with the following content
   
 ## Query driven validation
+
 <cite>[Competency questions][1]</cite>
+
 Write down those "basic" queries for which the ontology should provide answers.
 
 A query Q over ontology O requires a class C, then the vocabulary of O must always has C.
