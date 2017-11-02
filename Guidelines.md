@@ -57,7 +57,9 @@ The guidelines are developed as a question catalogue in order to keep it compati
 * Q: Must the sibling classes be pair-wise disjoint?
      * Yes or no
 
-* Q: Can a class has only one direct subclass? (there may be a modeling problem or the ontology is not complete)
+* Q: Can a class has only one direct subclass? 
+(there may be a modeling problem or the ontology is not complete)
+
 `No`  
 
 
