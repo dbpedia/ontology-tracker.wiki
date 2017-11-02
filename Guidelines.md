@@ -66,6 +66,7 @@ The guidelines are developed as a question catalogue in order to keep it compati
 (additional intermediate categories may be necessary)
 
 `No`  
+
 ---
 
 ## Property structure
