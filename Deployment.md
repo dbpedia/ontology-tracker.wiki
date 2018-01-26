@@ -1,6 +1,6 @@
 For deployment, the following docker-compose.yml file can be used
 
-`
+```
 version: '3'
 services:
     mongodb:
@@ -27,4 +27,5 @@ services:
         ports:
           - 8081:8081
         command: 'java -jar  /usr/src/ontology-tracker/target/ontology-tracker-1.0-SNAPSHOT-spring-boot.jar --server.port=8081'
-`
+
+```
